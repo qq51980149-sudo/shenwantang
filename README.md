@@ -17,6 +17,7 @@
 ### 未测试提示词库（未验证，仅供参考学习）
 
 - `未测试提示词库/提示词库精选.md` — 多库筛选去重精选 88 条（美食餐饮/广告与产品/美妆时尚与人物/写实叙事与长稿/变装与转场/运镜/UGC 与口播/声音与 ASMR），附去重日志与方法提炼。整类未测试：未经实际生成与审核，不得直接用于定稿生产。
+- `未测试提示词库/原库镜像/` — 6 个外部提示词库的文本镜像（muse-video-prompts、visual-prompt-feed、awesome-seedance-zerolu、awesome-ad-video-prompts、awesome-ai-restaurant-video-prompts、flaqai），详见类目内 `说明.md`。
 
 ### 七分米肠粉
 
